@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Yousuf Fardeen - Professional Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-code"></i></span>
+                <span class="logo-text">SYF</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#ado-tasks" class="nav-link">ADO Tasks</a></li>
+                <li><a href="#okr" class="nav-link">OKR</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="hero-title">Syed Yousuf Fardeen</h1>
+                    <p class="hero-subtitle">Software Engineer</p>
+                    <p class="hero-description">Passionate about building innovative solutions with expertise in .NET, Azure, DevOps, and AI technologies. Driving automation and efficiency at H&R Block.</p>
+                    <div class="hero-cta">
+                        <a href="#ado-tasks" class="btn btn-primary">
+                            <i class="fas fa-tasks"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalTasks">102</span>
+                            <span class="stat-label">ADO Tasks</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="closedTasks">85</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">9+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-frame">
+                        <img src="Syed-pp.jpg" alt="Syed Yousuf Fardeen" class="profile-photo">
+                        <div class="profile-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Professional Summary</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Engineer</h3>
+                    <p>Experienced in full-stack development with a focus on enterprise solutions, identity management, and cloud technologies.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Azure & DevOps</h3>
+                    <p>Proficient in Azure cloud services, CI/CD pipelines, and implementing DevOps practices for seamless deployments.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI & Innovation</h3>
+                    <p>Actively exploring AI technologies, MCP servers, and AI agents to drive automation and enhance productivity.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Identity & Access</h3>
+                    <p>Expert in PingDirectory, PingFederate, and CIAM solutions for secure identity and access management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            
+            <div class="skills-container">
+                <!-- Primary Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fas fa-star"></i> Primary Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-skill="95">
+                            <div class="skill-icon dotnet"><i class="fab fa-microsoft"></i></div>
+                            <div class="skill-info">
+                                <h4>ASP.NET</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="90">
+                            <div class="skill-icon azure"><i class="fab fa-microsoft"></i></div>
+                            <div class="skill-info">
+                                <h4>Azure</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="88">
+                            <div class="skill-icon ping"><i class="fas fa-database"></i></div>
+                            <div class="skill-info">
+                                <h4>PingDirectory</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="85">
+                            <div class="skill-icon sql"><i class="fas fa-database"></i></div>
+                            <div class="skill-info">
+                                <h4>SQL</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="82">
+                            <div class="skill-icon linux"><i class="fab fa-linux"></i></div>
+                            <div class="skill-info">
+                                <h4>Linux</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="85">
+                            <div class="skill-icon devops"><i class="fab fa-dev"></i></div>
+                            <div class="skill-info">
+                                <h4>DevOps</h4>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title"><i class="fas fa-code"></i> Secondary Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-skill="75">
+                            <div class="skill-icon angular"><i class="fab fa-angular"></i></div>
+                            <div class="skill-info">
+                                <h4>Angular</h4>
+                                <div class="skill-bar"><div class="skill-progress secondary" style="width: 75%"></div></div>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="70">
+                            <div class="skill-icon pingfed"><i class="fas fa-key"></i></div>
+                            <div class="skill-info">
+                                <h4>PingFederate</h4>
+                                <div class="skill-bar"><div class="skill-progress secondary" style="width: 70%"></div></div>
+                                <span class="skill-percent">70%</span>
+                            </div>
+                        </div>
+                        <div class="skill-card" data-skill="65">
+                            <div class="skill-icon java"><i class="fab fa-java"></i></div>
+                            <div class="skill-info">
+                                <h4>Java</h4>
+                                <div class="skill-bar"><div class="skill-progress secondary" style="width: 65%"></div></div>
+                                <span class="skill-percent">65%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ongoing Skills -->
+                <div class="skills-category ongoing">
+                    <h3 class="category-title"><i class="fas fa-rocket"></i> Learning & Growing</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card learning" data-skill="40">
+                            <div class="skill-icon ai"><i class="fas fa-brain"></i></div>
+                            <div class="skill-info">
+                                <h4>Artificial Intelligence</h4>
+                                <div class="skill-bar"><div class="skill-progress learning" style="width: 40%"></div></div>
+                                <span class="skill-status">In Progress</span>
+                            </div>
+                        </div>
+                        <div class="skill-card learning" data-skill="35">
+                            <div class="skill-icon mcp"><i class="fas fa-network-wired"></i></div>
+                            <div class="skill-info">
+                                <h4>MCP (Model Context Protocol)</h4>
+                                <div class="skill-bar"><div class="skill-progress learning" style="width: 35%"></div></div>
+                                <span class="skill-status">In Progress</span>
+                            </div>
+                        </div>
+                        <div class="skill-card learning" data-skill="30">
+                            <div class="skill-icon agents"><i class="fas fa-robot"></i></div>
+                            <div class="skill-info">
+                                <h4>AI Agents</h4>
+                                <div class="skill-bar"><div class="skill-progress learning" style="width: 30%"></div></div>
+                                <span class="skill-status">In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Chart -->
+            <div class="skills-chart-container">
+                <div class="chart-wrapper">
+                    <h3>Skills Distribution</h3>
+                    <canvas id="skillsRadarChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADO Tasks Section -->
+    <section id="ado-tasks" class="ado-tasks section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Azure DevOps</span>
+                <h2 class="section-title">Work Items & Deliverables</h2>
+            </div>
+
+            <!-- ADO Stats Cards -->
+            <div class="ado-stats">
+                <div class="stat-card">
+                    <div class="stat-icon total"><i class="fas fa-clipboard-list"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="statTotal">102</span>
+                        <span class="stat-name">Total Items</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon closed"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="statClosed">85</span>
+                        <span class="stat-name">Closed</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon active"><i class="fas fa-spinner"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="statActive">6</span>
+                        <span class="stat-name">Active</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon resolved"><i class="fas fa-flag-checkered"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="statResolved">1</span>
+                        <span class="stat-name">Resolved</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon new"><i class="fas fa-plus-circle"></i></div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="statNew">10</span>
+                        <span class="stat-name">New</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="charts-row">
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-pie"></i> Work Items by Status</h3>
+                    <canvas id="statusPieChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-bar"></i> Work Items by Type</h3>
+                    <canvas id="typeBarChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-doughnut"></i> Completion Rate</h3>
+                    <canvas id="completionDoughnutChart"></canvas>
+                    <div class="completion-text">
+                        <span class="completion-percent">83%</span>
+                        <span class="completion-label">Completed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work Items Categories -->
+            <div class="work-categories">
+                <h3><i class="fas fa-folder-open"></i> Key Project Areas</h3>
+                <div class="category-cards">
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h4>Identity & Access</h4>
+                        <p>PingDirectory, CIAM, Authentication workflows</p>
+                        <span class="category-count">25+ items</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-database"></i></div>
+                        <h4>Database & APIs</h4>
+                        <p>SQL procedures, API integrations, Data handling</p>
+                        <span class="category-count">20+ items</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                        <h4>Monitoring & Analytics</h4>
+                        <p>Datadog, Power BI, Telemetry integration</p>
+                        <span class="category-count">15+ items</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-vial"></i></div>
+                        <h4>Testing & QA</h4>
+                        <p>Regression testing, QA validation, Bug fixes</p>
+                        <span class="category-count">20+ items</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h4>Mobile & UI</h4>
+                        <p>IDScan, Mobile verification, UI components</p>
+                        <span class="category-count">12+ items</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-cogs"></i></div>
+                        <h4>Support & Maintenance</h4>
+                        <p>Production support, Bug fixes, Documentation</p>
+                        <span class="category-count">10+ items</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work Items Table -->
+            <div class="work-items-section">
+                <div class="section-controls">
+                    <h3><i class="fas fa-list"></i> All Work Items</h3>
+                    <div class="controls">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="searchInput" placeholder="Search work items...">
+                        </div>
+                        <select id="statusFilter" class="filter-select">
+                            <option value="all">All Status</option>
+                            <option value="Closed">Closed</option>
+                            <option value="Active">Active</option>
+                            <option value="New">New</option>
+                            <option value="Resolved">Resolved</option>
+                        </select>
+                        <select id="typeFilter" class="filter-select">
+                            <option value="all">All Types</option>
+                            <option value="User Story">User Story</option>
+                            <option value="Task">Task</option>
+                            <option value="Feature">Feature</option>
+                            <option value="Bug">Bug</option>
+                            <option value="Test Case">Test Case</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="workItemsTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Type</th>
+                                <th>Title</th>
+                                <th>Status</th>
+                                <th>Tags</th>
+                            </tr>
+                        </thead>
+                        <tbody id="workItemsBody">
+                            <!-- Work items will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="pagination" id="pagination">
+                    <!-- Pagination will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OKR Section -->
+    <section id="okr" class="okr section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Objectives & Key Results</span>
+                <h2 class="section-title">FY 2025/26 OKR Progress</h2>
+            </div>
+
+            <!-- OKR Overview Chart -->
+            <div class="okr-overview">
+                <div class="okr-chart-card">
+                    <h3><i class="fas fa-bullseye"></i> OKR Completion Overview</h3>
+                    <canvas id="okrProgressChart"></canvas>
+                </div>
+            </div>
+
+            <!-- OKR Cards -->
+            <div class="okr-cards">
+                <!-- OKR 1 -->
+                <div class="okr-card">
+                    <div class="okr-header">
+                        <div class="okr-number">01</div>
+                        <div class="okr-progress-ring">
+                            <svg viewBox="0 0 36 36">
+                                <path class="progress-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="progress-bar" stroke-dasharray="75, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            </svg>
+                            <span class="progress-text">75%</span>
+                        </div>
+                    </div>
+                    <div class="okr-content">
+                        <h4>Automation & Effort Savings</h4>
+                        <p class="okr-objective">Propose at least 1 idea per quarter for effort savings/automation in KTLO and >50% implemented and presented in leads meeting.</p>
+                        
+                        <div class="okr-achievements">
+                            <div class="achievement completed">
+                                <div class="achievement-icon"><i class="fas fa-check-circle"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">August 2025</span>
+                                    <p>Implemented <strong>AI Code Review Tool</strong> for automated code quality analysis</p>
+                                </div>
+                            </div>
+                            <div class="achievement completed">
+                                <div class="achievement-icon"><i class="fas fa-check-circle"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">October 2025</span>
+                                    <p>Integrated <strong>SonarQube MCP Server with VSCode</strong> for enhanced development workflow</p>
+                                </div>
+                            </div>
+                            <div class="achievement in-progress">
+                                <div class="achievement-icon"><i class="fas fa-spinner fa-spin"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">Current</span>
+                                    <p>Enhancing <strong>End-to-End Workflow Organization-wide using AI</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OKR 2 -->
+                <div class="okr-card">
+                    <div class="okr-header">
+                        <div class="okr-number">02</div>
+                        <div class="okr-progress-ring">
+                            <svg viewBox="0 0 36 36">
+                                <path class="progress-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="progress-bar green" stroke-dasharray="100, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            </svg>
+                            <span class="progress-text">100%</span>
+                        </div>
+                    </div>
+                    <div class="okr-content">
+                        <h4>Product/KTLO Innovation</h4>
+                        <p class="okr-objective">Propose at least 1 idea per quarter for product/KTLO and 50% implemented working with tech manager and product manager and presented in leads meeting.</p>
+                        
+                        <div class="okr-achievements">
+                            <div class="achievement completed">
+                                <div class="achievement-icon"><i class="fas fa-check-circle"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">September 2025</span>
+                                    <p>Presented <strong>AI Code Review Tool</strong> idea in leads meeting</p>
+                                </div>
+                            </div>
+                            <div class="achievement completed">
+                                <div class="achievement-icon"><i class="fas fa-check-circle"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">October 2025</span>
+                                    <p>Presented <strong>Code Review Tool Implementation</strong> results in leads meeting</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OKR 3 -->
+                <div class="okr-card">
+                    <div class="okr-header">
+                        <div class="okr-number">03</div>
+                        <div class="okr-progress-ring">
+                            <svg viewBox="0 0 36 36">
+                                <path class="progress-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="progress-bar orange" stroke-dasharray="50, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            </svg>
+                            <span class="progress-text">50%</span>
+                        </div>
+                    </div>
+                    <div class="okr-content">
+                        <h4>Hackathon & R&D Labs</h4>
+                        <p class="okr-objective">Participate in Hackathon/R&D labs to deliver >1 R&D/hackathon ideas beyond regular product delivery.</p>
+                        
+                        <div class="okr-achievements">
+                            <div class="achievement in-progress">
+                                <div class="achievement-icon"><i class="fas fa-code"></i></div>
+                                <div class="achievement-content">
+                                    <span class="achievement-date">AI Fest Hackathon</span>
+                                    <p>Building <strong>MCP Server from Scratch</strong> - demonstrating expertise in Model Context Protocol</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OKR Summary -->
+            <div class="okr-summary">
+                <div class="summary-card">
+                    <i class="fas fa-trophy"></i>
+                    <h4>Key Achievements</h4>
+                    <ul>
+                        <li>Pioneered AI-powered code review implementation</li>
+                        <li>Integrated SonarQube with VSCode via MCP</li>
+                        <li>Driving organization-wide AI workflow enhancements</li>
+                        <li>Active participant in AI Fest Hackathon</li>
+                    </ul>
+                </div>
+                <div class="summary-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h4>Innovation Focus</h4>
+                    <ul>
+                        <li>Automation in KTLO processes</li>
+                        <li>AI-driven development tools</li>
+                        <li>MCP Server development</li>
+                        <li>End-to-end workflow optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+
+            <div class="cert-container">
+                <!-- Completed Certifications -->
+                <div class="cert-category">
+                    <h3><i class="fas fa-award"></i> Completed</h3>
+                    <div class="cert-cards">
+                        <div class="cert-card completed">
+                            <div class="cert-badge">
+                                <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Azure Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="cert-icon-fallback" style="display: none;">
+                                    <i class="fab fa-microsoft"></i>
+                                </div>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Microsoft Azure Fundamentals</h4>
+                                <span class="cert-code">AZ-900</span>
+                                <p class="cert-issuer"><i class="fab fa-microsoft"></i> Microsoft</p>
+                                <span class="cert-status completed"><i class="fas fa-check-circle"></i> Completed</span>
+                            </div>
+                            <div class="cert-ribbon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- In Progress Certifications -->
+                <div class="cert-category">
+                    <h3><i class="fas fa-book-reader"></i> In Progress</h3>
+                    <div class="cert-cards">
+                        <div class="cert-card in-progress">
+                            <div class="cert-badge">
+                                <div class="cert-icon-fallback">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Azure AI Engineer Associate</h4>
+                                <span class="cert-code">AI-102</span>
+                                <p class="cert-issuer"><i class="fab fa-microsoft"></i> Microsoft</p>
+                                <div class="cert-progress">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" style="width: 60%"></div>
+                                    </div>
+                                    <span>60% Complete</span>
+                                </div>
+                                <span class="cert-status in-progress"><i class="fas fa-spinner fa-spin"></i> In Progress</span>
+                            </div>
+                        </div>
+                        <div class="cert-card in-progress">
+                            <div class="cert-badge">
+                                <div class="cert-icon-fallback terraform">
+                                    <i class="fas fa-cubes"></i>
+                                </div>
+                            </div>
+                            <div class="cert-info">
+                                <h4>HashiCorp Terraform Associate</h4>
+                                <span class="cert-code">Terraform</span>
+                                <p class="cert-issuer"><i class="fas fa-cloud"></i> HashiCorp</p>
+                                <div class="cert-progress">
+                                    <div class="progress-track">
+                                        <div class="progress-fill terraform" style="width: 40%"></div>
+                                    </div>
+                                    <span>40% Complete</span>
+                                </div>
+                                <span class="cert-status in-progress"><i class="fas fa-spinner fa-spin"></i> In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certification Timeline -->
+            <div class="cert-timeline">
+                <h3><i class="fas fa-road"></i> Certification Journey</h3>
+                <div class="timeline">
+                    <div class="timeline-item completed">
+                        <div class="timeline-marker"><i class="fas fa-check"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Completed</span>
+                            <h4>AZ-900</h4>
+                            <p>Azure Fundamentals</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item current">
+                        <div class="timeline-marker"><i class="fas fa-spinner fa-spin"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">In Progress</span>
+                            <h4>AI-102</h4>
+                            <p>Azure AI Engineer</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item current">
+                        <div class="timeline-marker"><i class="fas fa-spinner fa-spin"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">In Progress</span>
+                            <h4>Terraform</h4>
+                            <p>HashiCorp Associate</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item future">
+                        <div class="timeline-marker"><i class="fas fa-flag"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Goal</span>
+                            <h4>Next Steps</h4>
+                            <p>Continuous Learning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:syed.fardeen@hrblock.com">syed.fardeen@hrblock.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h4>Mobile</h4>
+                            <a href="tel:+917989166271">+91 7989166271</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-building"></i></div>
+                        <div class="contact-details">
+                            <h4>Organization</h4>
+                            <p>H&R Block</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <h3>Let's Connect!</h3>
+                    <p>Feel free to reach out for collaborations, discussions on technology, or any queries.</p>
+                    <div class="social-links">
+                        <a href="mailto:syed.fardeen@hrblock.com" class="social-btn email"><i class="fas fa-envelope"></i></a>
+                        <a href="#" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-btn github"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon"><i class="fas fa-code"></i></span>
+                    <span>Syed Yousuf Fardeen</span>
+                </div>
+                <p class="footer-text">© 2025 All Rights Reserved. Built with passion and dedication.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
